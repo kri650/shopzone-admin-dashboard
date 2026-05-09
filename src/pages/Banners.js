@@ -25,7 +25,7 @@ const Banners = () => {
   ];
 
   useEffect(() => {
-    const apiBase = process.env.REACT_APP_API_URL || 'http://localhost:5000/api';
+    const apiBase = process.env.REACT_APP_API_URL || 'https://backend-93wt.onrender.com/api';
     fetch(`${apiBase}/banners`)
       .then(res => res.json())
       .then(data => {
@@ -37,7 +37,7 @@ const Banners = () => {
   }, []);
 
   const saveBannersToAPI = (updatedList) => {
-    const apiBase = process.env.REACT_APP_API_URL || 'http://localhost:5000/api';
+    const apiBase = process.env.REACT_APP_API_URL || 'https://backend-93wt.onrender.com/api';
     fetch(`${apiBase}/banners`, {
       method: 'POST',
       headers: {
