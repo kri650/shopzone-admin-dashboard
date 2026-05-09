@@ -1,0 +1,131 @@
+.shipments .page-head {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 10px;
+}
+
+.shipments h1 {
+  font-size: 22px;
+  margin-bottom: 4px;
+}
+
+.shipments .actions {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.shipments .input {
+  padding: 10px 12px;
+  border-radius: 12px;
+  border: 1px solid var(--border);
+  min-width: 240px;
+}
+
+.select {
+  padding: 10px 12px;
+  border-radius: 12px;
+  border: 1px solid var(--border);
+  background: #fff;
+}
+
+.select.full {
+  width: 100%;
+}
+
+.ship-table .row {
+  grid-template-columns: 1fr 0.9fr 0.7fr 0.9fr 0.7fr 0.7fr;
+}
+
+.btn-row {
+  display: flex;
+  gap: 8px;
+  justify-content: flex-end;
+}
+
+.btn.btn-small {
+  width: auto;
+  padding: 10px 12px;
+  border-radius: 12px;
+  background: #111827;
+  color: #fff;
+  border: 1px solid rgba(17, 24, 39, 0.2);
+  cursor: pointer;
+  font-weight: 800;
+}
+
+.btn.btn-small.danger {
+  background: rgba(239, 68, 68, 0.14);
+  border-color: rgba(239, 68, 68, 0.35);
+  color: #7f1d1d;
+}
+
+.small {
+  font-size: 12px;
+}
+
+.modal-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(15, 23, 42, 0.55);
+  display: grid;
+  place-items: center;
+  z-index: 50;
+  padding: 20px;
+}
+
+.modal {
+  width: min(560px, 100%);
+  background: #fff;
+  border-radius: 16px;
+  border: 1px solid rgba(15, 23, 42, 0.12);
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.25);
+}
+
+.modal-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 14px 14px 10px;
+  border-bottom: 1px solid var(--border);
+}
+
+.modal-title {
+  font-weight: 900;
+}
+
+.modal-body {
+  padding: 14px;
+  display: grid;
+  gap: 10px;
+}
+
+.label {
+  font-size: 12px;
+  font-weight: 900;
+  color: #0f172a;
+}
+
+.btn.full {
+  width: 100%;
+}
+
+.empty {
+  padding: 16px;
+  color: var(--text-secondary);
+}
+
+@media (max-width: 1000px) {
+  .shipments .actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .shipments .input {
+    min-width: 0;
+    width: 100%;
+  }
+}
+
