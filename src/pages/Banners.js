@@ -25,7 +25,8 @@ const Banners = () => {
   ];
 
   useEffect(() => {
-    fetch('http://localhost:5000/api/banners')
+    const apiBase = process.env.REACT_APP_API_URL || 'http://localhost:5000/api';
+    fetch(`${apiBase}/banners`)
       .then(res => res.json())
       .then(data => {
         if (data && data.success && Array.isArray(data.banners)) {
@@ -36,7 +37,8 @@ const Banners = () => {
   }, []);
 
   const saveBannersToAPI = (updatedList) => {
-    fetch('http://localhost:5000/api/banners', {
+    const apiBase = process.env.REACT_APP_API_URL || 'http://localhost:5000/api';
+    fetch(`${apiBase}/banners`, {
       method: 'POST',
       headers: {
         'Content-Type': 'application/json',
